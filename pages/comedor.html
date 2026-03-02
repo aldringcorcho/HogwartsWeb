@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hogwarts | Gran Comedor</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="container">
+      <a href="../index.html">Inicio</a>
+      <a class="active" href="comedor.html">Gran Comedor</a>
+      <a href="pociones.html">Pociones</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <span class="badge">Misión 2 · Tablas y enlaces</span>
+      <h1>El Gran Comedor</h1>
+      <p>Crea una tabla con el menú de la semana. Estiliza la tabla desde <code class="inline">styles.css</code>.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Día</th>
+            <th>Desayuno</th>
+            <th>Comida</th>
+            <th>Cena</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lunes</td>
+            <td class="plato_dia">Tostadas Encantadas</td>
+            <td>Estofado de Calabaza</td>
+            <td>Pastel de Melaza</td>
+          </tr>
+          <tr>
+            <td>Martes</td>
+            <td>Avena de Elfos</td>
+            <td class="plato_dia">Pollo al Hipogrifo</td>
+            <td>Sopa de Caldo de Dragón</td>
+          </tr>
+          <tr>
+            <td>Miércoles</td>
+            <td class="plato_dia">Fruta del Bosque Prohibido</td>
+            <td>Raviolis de Mandrágora</td>
+            <td>Tarta de Chocolate Mágica</td>
+        <tr>
+          <td class="dia">Jueves</td> <!--Creamos un menu para los dias que faltaban y a los platos que escogimos de cada 
+          día le creamos una class para poderle hacer los respectivos cambios y se note que plato escogimos-->
+          <td>Huevos de Fénix Revueltos</td>
+          <td>Pastel de Carne de Troll</td>
+          <td class="plato_dia">Poción de Calabaza Asada</td>
+        </tr>
+        <tr>
+          <td class="dia">Viernes</td>
+          <td class="plato_dia">Galleta de Jengibre Voladora</td>
+          <td>Ensalada de Tentáculos de Pulpo</td>
+          <td>Filete de Thestral con Salsa de Unicornio</td>
+        </tr>
+        <tr>
+          <td class="dia">Sábado</td>
+          <td>Pan de Centauro con Mantequilla de Duende</td>
+          <td class="plato_dia">Lasaña de Basilisco</td>
+          <td>Helado de Flubberworm</td>
+        </tr>
+        <tr>
+          <td class="dia">Domingo</td>
+          <td>Desayuno Completo de Hagrid</td>
+          <td>Pescado al Horno del Lago Negro</td>
+          <td class="plato_dia">Pastel de Cumpleaños de Aldring</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="note">🪄 Reto: añade una fila por cada día y usa una clase CSS para resaltar el <em>plato del día</em>.</p>
+      <p><a class="btn" href="pociones.html">Ir a la Misión 3</a></p>
+    </section>
+  </main>
+
+   <footer class="container"> <!--En la misma class container cambiamos y agreagamo los datos que necesitamos al pie de la pagina-->
+    <p>© Aldring del Slytherin Web · Los Slytherin somos valientes, sí, pero no estúpidos.</p>
+  </footer> 
+  <footer class="container">
+    <p> <!-- Mas abajo creamos otra class con los respectivos nombres y los respectivos links para que no lleven 
+      a las otras paginas -->  
+      · <a class="pie" href="../index.html">INICIO</a>
+      · <a class="pie" href="pages/pociones.html">POCIONES</a> 
+      · <a class="pie" href="pages/contacto.html">CONTACTO</a> </p> 
+  </footer>
+</body>
+</html>
